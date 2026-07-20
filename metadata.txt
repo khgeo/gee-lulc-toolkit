@@ -1,0 +1,30 @@
+[general]
+name=GEE LULC Toolkit
+qgisMinimumVersion=3.22
+description=Land-use/land-cover mapping with Google Earth Engine: load Sentinel-1/2 and Landsat composites, compute spectral indices, create and label sample points, run supervised or unsupervised classification with accuracy assessment, and build a print-ready map.
+version=1.0.0
+author=YAM Sarath
+email=yam.sarath@rupp.edu.kh
+about=An end-to-end land-use/land-cover (LULC) classification workflow powered by Google Earth Engine inside QGIS. One combined window guides you from image loading to a finished map: composites and spectral indices, stratified sample points, point labeling (LULC, ESA WorldCover, or custom schemes) with a 4-view labeling window, Random Forest / GBT / CART / SVM or unsupervised clustering, Olofsson area-adjusted accuracy, Jeffries-Matusita separability, and a map layout builder. Requires the earthengine-api Python package in the QGIS Python environment and a Google Cloud project registered for Earth Engine.
+tracker=https://github.com/khgeo/gee-lulc-toolkit/issues
+repository=https://github.com/khgeo/gee-lulc-toolkit
+homepage=https://github.com/khgeo/gee-lulc-toolkit
+tags=earth engine,google earth engine,lulc,land cover,classification,random forest,remote sensing,sentinel,landsat,accuracy assessment
+category=Raster
+license=GPL-2.0-or-later
+experimental=False
+deprecated=False
+icon=icons/icon.png
+changelog=1.0.0
+    - Initial public release.
+    - Combined single-window workflow with six tools as tabs.
+    - Load Sentinel-1/2 and Landsat composites from Google Earth Engine
+      with ~29 spectral indices and temporal metrics.
+    - Stratified sampling (Cochran size, Olofsson allocation).
+    - Point labeling with LULC, ESA WorldCover 2021, or custom schemes,
+      a 4-view synchronized labeling window, and GCP shapefile support.
+    - Supervised (RF/GBT/CART/SVM) and unsupervised (K-Means, X-Means,
+      Cascade K-Means, LVQ) classification with cluster reclassification.
+    - Olofsson area-adjusted accuracy with 95% confidence intervals;
+      Jeffries-Matusita separability with a live interactive plot.
+    - Map layout builder with two locator insets and DD/DMS/UTM grids.
