@@ -29,6 +29,19 @@ all inside QGIS.
 6. **Map Layout** - a print-ready map with two locator insets, legend, and
    accuracy line.
 
+## Example: Phnom Penh 2025
+
+A 10 m, six-class land-cover map of Phnom Penh for 2025 was made with the
+same workflow in Google Earth Engine: Sentinel-1/2, Landsat 8/9 and NASADEM
+composites, spectral indices, labelled samples and a Random Forest
+classifier, with RF, GBT, CART and SVM compared. It reached 96.5% overall
+accuracy on an independent hold-out set.
+
+![LULC 2025 Phnom Penh](https://raw.githubusercontent.com/khgeo/lulc-phnom-penh-2025/main/images/01_map_accuracy.webp)
+
+Methods, accuracy tables and the interactive app:
+[lulc-phnom-penh-2025](https://github.com/khgeo/lulc-phnom-penh-2025)
+
 ## Quick start
 
 1. Install from ZIP (Plugins ▸ Manage and Install ▸ Install from ZIP).
